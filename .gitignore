@@ -1,0 +1,26 @@
+# Personal notes, kept local
+/notes.md
+
+### Python ###
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+### Virtual environments ###
+.venv/
+venv/
+.env
+
+### Editors ###
+.idea/
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
+desktop.ini
